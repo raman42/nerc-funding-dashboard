@@ -1,0 +1,121 @@
+grant_id,title,amount,start_year,institution,research_area,region,duration_months
+NE/T000001/1,Marine biodiversity monitoring in UK waters - Phase 1,568786,2022,University of Southampton,Atmospheric Science,England,30
+NE/T000002/1,Freshwater ecosystem resilience - Phase 1,534785,2024,University of Cambridge,Marine Biology,England,48
+NE/T000003/1,Climate impacts on Arctic ecosystems - Phase 1,229123,2021,University of Manchester,Atmospheric Science,England,48
+NE/T000004/1,Climate impacts on Arctic ecosystems - Phase 3,284248,2024,National Oceanography Centre,Environmental Chemistry,England,30
+NE/T000005/1,Climate change adaptation strategies - Phase 2,604374,2020,Plymouth Marine Laboratory,Biodiversity & Conservation,England,42
+NE/T000006/1,UK air quality monitoring network expansion - Phase 1,292886,2022,University of Bristol,Marine Biology,England,24
+NE/T000007/1,Marine biodiversity monitoring in UK waters - Phase 2,624331,2022,University of Manchester,Polar Science,England,24
+NE/T000008/1,Sustainable agriculture soil health - Phase 3,245444,2023,University of Exeter,Marine Biology,England,48
+NE/T000009/1,Renewable energy environmental impacts - Phase 3,504282,2022,University of Leeds,Atmospheric Science,England,24
+NE/T000010/1,Deep ocean exploration and mapping - Phase 1,585310,2022,University of Edinburgh,Marine Biology,Scotland,30
+NE/T000011/1,Marine biodiversity monitoring in UK waters - Phase 2,325738,2023,University College London,Earth Science,England,30
+NE/T000012/1,Biodiversity loss in temperate forests - Phase 1,531364,2022,University of Bristol,Marine Biology,England,48
+NE/T000013/1,Carbon sequestration in peatland restoration - Phase 3,562272,2021,University of Southampton,Biodiversity & Conservation,England,42
+NE/T000014/1,UK air quality monitoring network expansion - Phase 3,540795,2024,University of Manchester,Atmospheric Science,England,36
+NE/T000015/1,Urban green space biodiversity - Phase 1,300087,2020,University College London,Earth Science,England,42
+NE/T000016/1,Marine biodiversity monitoring in UK waters - Phase 1,477365,2022,University of Leeds,Atmospheric Science,England,42
+NE/T000017/1,Microplastics in marine environments - Phase 3,420570,2021,University of Manchester,Polar Science,England,30
+NE/T000018/1,Freshwater ecosystem resilience - Phase 3,462579,2022,Imperial College London,Environmental Chemistry,England,48
+NE/T000019/1,Biodiversity loss in temperate forests - Phase 1,252525,2024,University of Manchester,Hydrology,England,24
+NE/T000020/1,Climate impacts on Arctic ecosystems - Phase 1,260132,2021,University of Glasgow,Environmental Chemistry,Scotland,48
+NE/T000021/1,Antarctic ice sheet dynamics and sea level - Phase 2,492417,2023,University of Oxford,Oceanography,England,36
+NE/T000022/1,Renewable energy environmental impacts - Phase 1,536664,2020,British Antarctic Survey,Oceanography,England,36
+NE/T000023/1,Deep ocean exploration and mapping - Phase 2,238485,2022,University of Glasgow,Environmental Chemistry,Scotland,30
+NE/T000024/1,Climate impacts on Arctic ecosystems - Phase 3,639199,2022,Plymouth Marine Laboratory,Oceanography,England,30
+NE/T000025/1,Microplastics in marine environments - Phase 1,636402,2022,British Antarctic Survey,Oceanography,England,48
+NE/T000026/1,Carbon sequestration in peatland restoration - Phase 2,579775,2021,Imperial College London,Oceanography,England,48
+NE/T000027/1,Climate impacts on Arctic ecosystems - Phase 3,349951,2023,Durham University,Climate Science,England,24
+NE/T000028/1,Biodiversity loss in temperate forests - Phase 2,305541,2020,Durham University,Atmospheric Science,England,48
+NE/T000029/1,Marine biodiversity monitoring in UK waters - Phase 3,434798,2020,University of Oxford,Oceanography,England,30
+NE/T000030/1,Deep ocean exploration and mapping - Phase 2,468255,2021,University of Cambridge,Polar Science,England,48
+NE/T000031/1,Climate change adaptation strategies - Phase 2,291043,2024,University College London,Atmospheric Science,England,36
+NE/T000032/1,Deep ocean exploration and mapping - Phase 3,375779,2023,University of Manchester,Oceanography,England,42
+NE/T000033/1,Ocean acidification effects on coral reefs - Phase 1,213568,2022,University of Oxford,Climate Science,England,48
+NE/T000034/1,Ocean acidification effects on coral reefs - Phase 3,295457,2020,British Antarctic Survey,Marine Biology,England,24
+NE/T000035/1,Marine biodiversity monitoring in UK waters - Phase 1,630696,2022,Imperial College London,Marine Biology,England,48
+NE/T000036/1,UK air quality monitoring network expansion - Phase 3,434496,2021,Imperial College London,Oceanography,England,30
+NE/T000037/1,Microplastics in marine environments - Phase 3,482100,2023,University of Exeter,Atmospheric Science,England,42
+NE/T000038/1,Antarctic ice sheet dynamics and sea level - Phase 1,229453,2020,University of Glasgow,Environmental Chemistry,Scotland,36
+NE/T000039/1,Antarctic ice sheet dynamics and sea level - Phase 2,632899,2020,University of Manchester,Marine Biology,England,24
+NE/T000040/1,Freshwater ecosystem resilience - Phase 2,599741,2020,University of Manchester,Atmospheric Science,England,30
+NE/T000041/1,Coastal erosion monitoring system - Phase 2,253495,2023,Imperial College London,Biodiversity & Conservation,England,36
+NE/T000042/1,Ocean acidification effects on coral reefs - Phase 1,412328,2024,Plymouth Marine Laboratory,Marine Biology,England,24
+NE/T000043/1,Coastal erosion monitoring system - Phase 1,228896,2021,University of Southampton,Biodiversity & Conservation,England,42
+NE/T000044/1,Sustainable agriculture soil health - Phase 1,633325,2023,Plymouth Marine Laboratory,Climate Science,England,30
+NE/T000045/1,Climate impacts on Arctic ecosystems - Phase 2,319042,2023,University of Manchester,Polar Science,England,42
+NE/T000046/1,Freshwater ecosystem resilience - Phase 3,527011,2023,University of Exeter,Biodiversity & Conservation,England,30
+NE/T000047/1,Ocean acidification effects on coral reefs - Phase 1,483657,2024,University of Leeds,Climate Science,England,36
+NE/T000048/1,Climate impacts on Arctic ecosystems - Phase 3,429974,2024,University of Edinburgh,Oceanography,Scotland,30
+NE/T000049/1,Coastal erosion monitoring system - Phase 1,626348,2021,University of Edinburgh,Marine Biology,Scotland,48
+NE/T000050/1,Deep ocean exploration and mapping - Phase 1,391694,2020,University of Oxford,Atmospheric Science,England,48
+NE/T000051/1,Climate impacts on Arctic ecosystems - Phase 3,222982,2023,National Oceanography Centre,Oceanography,England,36
+NE/T000052/1,UK air quality monitoring network expansion - Phase 1,531129,2022,Durham University,Atmospheric Science,England,36
+NE/T000053/1,Carbon sequestration in peatland restoration - Phase 3,518428,2022,University of Manchester,Hydrology,England,36
+NE/T000054/1,Urban green space biodiversity - Phase 1,184883,2023,Durham University,Marine Biology,England,24
+NE/T000055/1,Ocean acidification effects on coral reefs - Phase 3,319041,2021,British Antarctic Survey,Earth Science,England,24
+NE/T000056/1,Ocean acidification effects on coral reefs - Phase 2,329415,2021,Durham University,Hydrology,England,48
+NE/T000057/1,UK air quality monitoring network expansion - Phase 3,603152,2024,University of Exeter,Climate Science,England,48
+NE/T000058/1,Microplastics in marine environments - Phase 3,234309,2021,University of Leeds,Polar Science,England,24
+NE/T000059/1,Marine biodiversity monitoring in UK waters - Phase 3,470048,2021,Durham University,Polar Science,England,36
+NE/T000060/1,Ocean acidification effects on coral reefs - Phase 3,359768,2021,National Oceanography Centre,Polar Science,England,48
+NE/T000061/1,UK air quality monitoring network expansion - Phase 1,228390,2023,Plymouth Marine Laboratory,Polar Science,England,24
+NE/T000062/1,Biodiversity loss in temperate forests - Phase 1,514030,2022,University of Edinburgh,Biodiversity & Conservation,Scotland,42
+NE/T000063/1,Freshwater ecosystem resilience - Phase 2,474076,2020,British Antarctic Survey,Marine Biology,England,24
+NE/T000064/1,Freshwater ecosystem resilience - Phase 1,466046,2020,Durham University,Earth Science,England,48
+NE/T000065/1,Carbon sequestration in peatland restoration - Phase 2,246818,2020,British Antarctic Survey,Polar Science,England,36
+NE/T000066/1,Microplastics in marine environments - Phase 1,367595,2021,Durham University,Atmospheric Science,England,24
+NE/T000067/1,Urban green space biodiversity - Phase 3,643541,2023,University of Bristol,Biodiversity & Conservation,England,30
+NE/T000068/1,Carbon sequestration in peatland restoration - Phase 1,642115,2023,University College London,Climate Science,England,30
+NE/T000069/1,Microplastics in marine environments - Phase 2,590195,2023,University of Exeter,Atmospheric Science,England,36
+NE/T000070/1,Urban green space biodiversity - Phase 3,236673,2023,University of Cambridge,Climate Science,England,42
+NE/T000071/1,Ocean acidification effects on coral reefs - Phase 2,363321,2022,Imperial College London,Atmospheric Science,England,30
+NE/T000072/1,Deep ocean exploration and mapping - Phase 1,388910,2022,University of Edinburgh,Polar Science,Scotland,24
+NE/T000073/1,UK air quality monitoring network expansion - Phase 2,516321,2024,University of Glasgow,Environmental Chemistry,Scotland,48
+NE/T000074/1,Climate impacts on Arctic ecosystems - Phase 1,639820,2022,University of Bristol,Biodiversity & Conservation,England,48
+NE/T000075/1,Climate impacts on Arctic ecosystems - Phase 1,492775,2023,University of Leeds,Earth Science,England,36
+NE/T000076/1,Climate change adaptation strategies - Phase 3,240631,2023,University of Manchester,Atmospheric Science,England,36
+NE/T000077/1,Freshwater ecosystem resilience - Phase 2,180886,2024,University of Edinburgh,Oceanography,Scotland,30
+NE/T000078/1,Antarctic ice sheet dynamics and sea level - Phase 1,528251,2022,University of Bristol,Earth Science,England,24
+NE/T000079/1,Microplastics in marine environments - Phase 2,445878,2022,University of Exeter,Environmental Chemistry,England,36
+NE/T000080/1,Freshwater ecosystem resilience - Phase 2,470671,2021,University of Manchester,Atmospheric Science,England,42
+NE/T000081/1,Antarctic ice sheet dynamics and sea level - Phase 3,572237,2021,University of Southampton,Polar Science,England,42
+NE/T000082/1,Renewable energy environmental impacts - Phase 1,339317,2022,British Antarctic Survey,Atmospheric Science,England,42
+NE/T000083/1,Climate change adaptation strategies - Phase 3,523254,2022,University of Glasgow,Hydrology,Scotland,42
+NE/T000084/1,Deep ocean exploration and mapping - Phase 1,448002,2023,Plymouth Marine Laboratory,Biodiversity & Conservation,England,24
+NE/T000085/1,Coastal erosion monitoring system - Phase 3,511843,2024,University of Leeds,Earth Science,England,24
+NE/T000086/1,Urban green space biodiversity - Phase 1,532738,2022,University College London,Atmospheric Science,England,30
+NE/T000087/1,Climate impacts on Arctic ecosystems - Phase 1,308368,2023,University of Cambridge,Marine Biology,England,42
+NE/T000088/1,Microplastics in marine environments - Phase 3,481817,2021,University of Manchester,Environmental Chemistry,England,42
+NE/T000089/1,Ocean acidification effects on coral reefs - Phase 1,523963,2020,University of Manchester,Marine Biology,England,42
+NE/T000090/1,Carbon sequestration in peatland restoration - Phase 3,451559,2023,Imperial College London,Climate Science,England,48
+NE/T000091/1,Microplastics in marine environments - Phase 1,419317,2021,Imperial College London,Hydrology,England,48
+NE/T000092/1,Climate change adaptation strategies - Phase 2,575968,2023,British Antarctic Survey,Oceanography,England,42
+NE/T000093/1,Microplastics in marine environments - Phase 3,413787,2021,University College London,Hydrology,England,42
+NE/T000094/1,Urban green space biodiversity - Phase 1,620330,2022,University of Leeds,Oceanography,England,42
+NE/T000095/1,Ocean acidification effects on coral reefs - Phase 2,410619,2020,University of Southampton,Polar Science,England,30
+NE/T000096/1,Biodiversity loss in temperate forests - Phase 2,648203,2024,University of Leeds,Marine Biology,England,30
+NE/T000097/1,Ocean acidification effects on coral reefs - Phase 2,543829,2021,University of Cambridge,Atmospheric Science,England,24
+NE/T000098/1,Antarctic ice sheet dynamics and sea level - Phase 2,464484,2023,University of Manchester,Environmental Chemistry,England,24
+NE/T000099/1,Renewable energy environmental impacts - Phase 2,384198,2024,Imperial College London,Climate Science,England,48
+NE/T000100/1,Sustainable agriculture soil health - Phase 1,364422,2022,University of Manchester,Environmental Chemistry,England,42
+NE/T000101/1,Freshwater ecosystem resilience - Phase 3,466330,2024,British Antarctic Survey,Atmospheric Science,England,42
+NE/T000102/1,UK air quality monitoring network expansion - Phase 2,434616,2020,Imperial College London,Environmental Chemistry,England,36
+NE/T000103/1,Deep ocean exploration and mapping - Phase 2,559679,2021,University of Southampton,Hydrology,England,30
+NE/T000104/1,Coastal erosion monitoring system - Phase 1,386580,2024,National Oceanography Centre,Climate Science,England,24
+NE/T000105/1,Antarctic ice sheet dynamics and sea level - Phase 1,634479,2023,University of Southampton,Biodiversity & Conservation,England,24
+NE/T000106/1,Antarctic ice sheet dynamics and sea level - Phase 2,290970,2023,University of Leeds,Earth Science,England,36
+NE/T000107/1,Microplastics in marine environments - Phase 2,325886,2023,University of Glasgow,Polar Science,Scotland,24
+NE/T000108/1,Climate impacts on Arctic ecosystems - Phase 3,462810,2020,Plymouth Marine Laboratory,Earth Science,England,30
+NE/T000109/1,Marine biodiversity monitoring in UK waters - Phase 3,201106,2020,University of Southampton,Atmospheric Science,England,30
+NE/T000110/1,Climate impacts on Arctic ecosystems - Phase 3,259892,2021,University College London,Biodiversity & Conservation,England,42
+NE/T000111/1,Marine biodiversity monitoring in UK waters - Phase 3,294276,2023,University of Southampton,Polar Science,England,36
+NE/T000112/1,Climate change adaptation strategies - Phase 3,572128,2020,University of Cambridge,Biodiversity & Conservation,England,36
+NE/T000113/1,Climate change adaptation strategies - Phase 1,343555,2024,University of Oxford,Environmental Chemistry,England,42
+NE/T000114/1,Ocean acidification effects on coral reefs - Phase 1,490429,2021,University of Exeter,Marine Biology,England,36
+NE/T000115/1,Deep ocean exploration and mapping - Phase 3,602328,2020,University College London,Climate Science,England,36
+NE/T000116/1,Antarctic ice sheet dynamics and sea level - Phase 3,374285,2020,British Antarctic Survey,Oceanography,England,36
+NE/T000117/1,Renewable energy environmental impacts - Phase 2,611138,2023,University of Edinburgh,Marine Biology,Scotland,42
+NE/T000118/1,Deep ocean exploration and mapping - Phase 2,550833,2021,University of Bristol,Environmental Chemistry,England,30
+NE/T000119/1,Coastal erosion monitoring system - Phase 3,321600,2024,University of Exeter,Oceanography,England,42
+NE/T000120/1,Antarctic ice sheet dynamics and sea level - Phase 3,490627,2022,Plymouth Marine Laboratory,Earth Science,England,30
